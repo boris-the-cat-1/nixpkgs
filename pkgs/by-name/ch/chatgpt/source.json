@@ -1,36 +1,36 @@
 {
   "aarch64-darwin": {
-    "version": "26.1209.32027",
+    "version": "26.1215.22330",
     "src": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1209.32027.zip",
-      "hash": "sha256-iVOyQiVXu5ty2BdLfIR1u7PTYma4i9FCF4ts3+O1wpw="
+      "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.22330.zip",
+      "hash": "sha256-cMzRb6IT4LCJplRv5KwenZ1UhW/LcKI5+3R/BXsxsfw="
     }
   },
   "aarch64-linux": {
-    "version": "26.1209.32027",
+    "version": "26.1215.22330",
     "src": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.32027_arm64.deb",
-      "hash": "sha256-IwLN6BFPzPVkx0gH7i+57fP3I/6VQB8u6KcXjBeYmBs="
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.22330_arm64.deb",
+      "hash": "sha256-KiFMTrSehNRYwtuEgn01WxpbKRJpjTIfKYKIxN5eOjU="
     },
     "primaryRuntime": {
-      "version": "26.1210.11222",
+      "version": "26.1216.11921",
       "src": {
-        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1210.11222/codex-primary-runtime-linux-arm64-26.1210.11222.tar.xz",
-        "hash": "sha256-3xX44CUPqA4P2y4DvbOcF//nYuuyM9Vm07ZL991B7qs="
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1216.11921/codex-primary-runtime-linux-arm64-26.1216.11921.tar.xz",
+        "hash": "sha256-mD/Vh1jZoDkzENbz+FxkaloW+IYWmZBKOR+XdUJk1Xc="
       }
     }
   },
   "x86_64-linux": {
-    "version": "26.1209.32027",
+    "version": "26.1215.22330",
     "src": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.32027_amd64.deb",
-      "hash": "sha256-g11ucJ+moXHLZvdMSyBMCAUFOdydc5Y/MM2eHLT3U2E="
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.22330_amd64.deb",
+      "hash": "sha256-aMnWBsykpelhtG+QFOJnUBK4+hPXPRV2HXGE2xJeFJo="
     },
     "primaryRuntime": {
-      "version": "26.1210.11222",
+      "version": "26.1216.11921",
       "src": {
-        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1210.11222/codex-primary-runtime-linux-x64-26.1210.11222.tar.xz",
-        "hash": "sha256-89wvE9QvJOpdH3S4yk/lWYxATr7wPZTp9wFsNIeSVYM="
+        "url": "https://persistent.oaistatic.com/codex-primary-runtime/26.1216.11921/codex-primary-runtime-linux-x64-26.1216.11921.tar.xz",
+        "hash": "sha256-T7nNJeUXJJ3bG9oSlNGOuW041/e7e2umUuZBrBDvrOA="
       }
     }
   }
